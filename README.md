@@ -52,6 +52,6 @@ When I'm not training models or wiring up APIs, I'm exploring whatever feels int
 <div align="center">
 
 
-![Gitwood](https://raw.githubusercontent.com/winther-s0ldier/gitwood/main/gitwood.svg)
+![Pixel-art tree grown from my GitHub contributions](https://raw.githubusercontent.com/winther-s0ldier/gitwood/main/gitwood.svg)
 
 </div>
